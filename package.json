@@ -1,0 +1,13 @@
+{
+  "name": "cinematch-dsa-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CineMatch movie and TV discovery app with a Node.js backend and DSA-based recommendations",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

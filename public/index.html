@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CineMatch - browse popular movies and TV shows.">
+  <title>CineMatch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#" data-view="home">CineMatch</a>
+    <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <button class="nav-link active" data-view="home">Home</button>
+      <button class="nav-link" data-view="movies">Movies</button>
+      <button class="nav-link" data-view="series">TV Shows</button>
+      <button class="nav-link" data-view="favorites">My List <span id="listCount">0</span></button>
+    </nav>
+    <div class="nav-actions">
+      <button class="search-button" id="searchButton" aria-label="Search">🔍</button>
+      <button class="login-button" id="loginButton">Login</button>
+    </div>
+  </header>
+  <div class="search-bar" id="searchBar" hidden>
+    <input type="search" id="searchInput" placeholder="Search movies and TV shows...">
+    <button id="closeSearch">Close</button>
+  </div>
+  <main>
+    <section class="hero" id="heroSlider" aria-label="Featured movies">
+      <div class="hero-content" id="heroContent" aria-live="polite">
+        <span class="tag">Featured Movie</span>
+        <h1 id="heroTitle">INTERSTELLAR</h1>
+        <p class="details" id="heroDetails">2014 &nbsp; | &nbsp; 2h 49m &nbsp; | &nbsp; Sci-Fi</p>
+        <p id="heroDescription">When Earth becomes uninhabitable, a former NASA pilot joins a mission through space to find a new home for humanity.</p>
+        <div class="hero-buttons">
+          <button class="list-button favorite-button" id="heroFavorite" data-id="interstellar">＋ My List</button>
+        </div>
+      </div>
+      <div class="hero-controls" aria-label="Featured movie controls">
+        <button class="hero-arrow" id="heroPrev" aria-label="Previous featured movie">‹</button>
+        <button class="hero-arrow" id="heroNext" aria-label="Next featured movie">›</button>
+      </div>
+      <div class="hero-indicators" id="heroIndicators" aria-label="Choose featured movie"></div>
+    </section>
+    <section class="content-section" id="catalog">
+      <div class="section-title">
+        <h2 id="pageTitle">Popular on CineMatch</h2>
+        <p id="resultText">Movies and shows you may like</p>
+      </div>
+      <section class="recommendation-section" id="recommendationSection" aria-label="Suggested films">
+        <div class="recommendation-heading">
+          <div><span class="section-kicker">PICKED FOR YOU</span><h3>Suggested Films</h3><p id="recommendationSubtitle">Discover something worth watching next.</p></div>
+          <div class="slider-controls">
+            <button class="slider-arrow" id="recommendPrev" aria-label="Previous recommendations">‹</button>
+            <button class="slider-arrow" id="recommendNext" aria-label="Next recommendations">›</button>
+          </div>
+        </div>
+        <div class="slider-viewport" id="recommendViewport">
+          <div class="recommendation-track" id="recommendTrack"></div>
+        </div>
+      </section>
+      <div id="rowsContainer"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <h3>No titles found</h3>
+        <p>Try another search or add some titles to your list.</p>
+        <button class="play-button" data-view="home">Go Home</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>CineMatch</p>
+    <span>Movies and TV shows in one place.</span>
+  </footer>
+  <div class="modal" id="loginModal" hidden>
+    <div class="modal-box">
+      <button class="close-modal" id="closeModal">×</button>
+      <h2 id="authTitle">Welcome to CineMatch</h2>
+      <p>Sign in or create an account to save your favorites.</p>
+      <div class="auth-tabs">
+        <button class="auth-tab active" type="button" data-auth="login">Login</button>
+        <button class="auth-tab" type="button" data-auth="register">Register</button>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="student@example.com" required>
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="At least 8 characters" minlength="8" required>
+        <button type="submit" class="play-button">Login</button>
+      </form>
+      <form id="registerForm" class="auth-form" hidden>
+        <label for="registerName">Full Name</label>
+        <input type="text" id="registerName" placeholder="Your name" required>
+        <label for="registerEmail">Email</label>
+        <input type="email" id="registerEmail" placeholder="student@example.com" required>
+        <label for="registerPassword">Password</label>
+        <input type="password" id="registerPassword" placeholder="At least 8 characters" minlength="8" required>
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" placeholder="Enter password again" minlength="8" required>
+        <p class="form-error" id="registerError"></p>
+        <button type="submit" class="play-button">Create Account</button>
+      </form>
+    </div>
+  </div>
+  <div class="modal" id="detailsModal" hidden>
+    <div class="details-box">
+      <button class="close-modal" id="closeDetails" aria-label="Close">×</button>
+      <img id="detailsPoster" src="" alt="">
+      <div class="details-content">
+        <span id="detailsType"></span>
+        <h2 id="detailsTitle"></h2>
+        <p class="details-meta" id="detailsMeta"></p>
+        <div class="details-rating" id="detailsRating"></div>
+        <h3 class="details-section-heading">Overview</h3>
+        <p class="details-description" id="detailsDescription"></p>
+        <h3 class="details-section-heading">Cast</h3>
+        <p class="details-cast" id="detailsCast"></p>
+        <div class="details-actions">
+          <!-- <button class="play-button" id="detailsPlay">▶ Play</button> -->
+          <button class="list-button" id="detailsFavorite">＋ My List</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

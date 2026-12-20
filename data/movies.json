@@ -1,0 +1,343 @@
+[
+  {
+    "id": "interstellar",
+    "title": "Interstellar",
+    "type": "movie",
+    "year": 2014,
+    "rating": 8.7,
+    "genre": "Sci-Fi",
+    "row": "Popular Movies",
+    "poster": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "description": "A team of explorers travels through a wormhole in space in an attempt to secure humanity’s future.",
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Jessica Chastain",
+      "Michael Caine"
+    ],
+    "overview": "A former pilot joins a secret space mission through a wormhole in search of a habitable world. As the crew travels across distant planets, time passes differently for them and the people they left behind. The story explores survival, family, sacrifice, and humanity’s future."
+  },
+  {
+    "id": "inception",
+    "title": "Inception",
+    "type": "movie",
+    "year": 2010,
+    "rating": 8.8,
+    "genre": "Sci-Fi",
+    "row": "Popular Movies",
+    "poster": "/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+    "description": "A skilled thief who steals secrets through dreams is offered a chance to erase his past by planting an idea.",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Elliot Page",
+      "Tom Hardy",
+      "Ken Watanabe"
+    ],
+    "overview": "Dom Cobb is an expert at entering people’s dreams to steal secrets. He is offered a chance to return to his children if he can perform the difficult task of planting an idea in someone’s mind. The mission blurs the boundaries between dreams, memory, and reality."
+  },
+  {
+    "id": "dark-knight",
+    "title": "The Dark Knight",
+    "type": "movie",
+    "year": 2008,
+    "rating": 9.0,
+    "genre": "Action",
+    "row": "Popular Movies",
+    "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "description": "Batman faces a criminal mastermind whose campaign of chaos pushes Gotham and its heroes to their limits.",
+    "cast": [
+      "Christian Bale",
+      "Heath Ledger",
+      "Aaron Eckhart",
+      "Gary Oldman",
+      "Maggie Gyllenhaal"
+    ],
+    "overview": "Batman works with Lieutenant James Gordon and District Attorney Harvey Dent to weaken organised crime in Gotham. Their efforts are challenged by the Joker, a criminal who uses fear and chaos to test the limits of the city’s heroes."
+  },
+  {
+    "id": "oppenheimer",
+    "title": "Oppenheimer",
+    "type": "movie",
+    "year": 2023,
+    "rating": 8.1,
+    "genre": "Drama",
+    "row": "Popular Movies",
+    "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+    "description": "The story of the scientist who led the Manhattan Project and faced the consequences of creating the atomic bomb.",
+    "cast": [
+      "Cillian Murphy",
+      "Emily Blunt",
+      "Matt Damon",
+      "Robert Downey Jr.",
+      "Florence Pugh"
+    ],
+    "overview": "The film follows theoretical physicist J. Robert Oppenheimer and his role in the Manhattan Project during World War II. It examines the scientific, political, and personal consequences of developing the atomic bomb, including the scrutiny he faced in the years that followed."
+  },
+  {
+    "id": "dune-two",
+    "title": "Dune: Part Two",
+    "type": "movie",
+    "year": 2024,
+    "rating": 8.5,
+    "genre": "Sci-Fi",
+    "row": "Popular Movies",
+    "poster": "/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+    "description": "Paul Atreides joins the Fremen and prepares to face the people responsible for destroying his family.",
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson",
+      "Austin Butler",
+      "Florence Pugh"
+    ],
+    "overview": "Paul Atreides joins Chani and the Fremen on Arrakis while seeking justice against those who destroyed his family. As he faces a choice between love and the fate of the universe, rival forces gather around the planet’s valuable spice."
+  },
+  {
+    "id": "avengers-endgame",
+    "title": "Avengers: Endgame",
+    "type": "movie",
+    "year": 2019,
+    "rating": 8.4,
+    "genre": "Action",
+    "row": "Popular Movies",
+    "poster": "/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    "description": "The surviving Avengers make one final attempt to reverse the destruction caused by Thanos.",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Mark Ruffalo",
+      "Chris Hemsworth",
+      "Scarlett Johansson"
+    ],
+    "overview": "After a devastating defeat leaves the universe changed, the remaining Avengers search for a way to undo Thanos’s actions. Their final mission brings together familiar allies and tests the team’s courage, loyalty, and willingness to sacrifice."
+  },
+  {
+    "id": "stranger-things",
+    "title": "Stranger Things",
+    "type": "series",
+    "year": 2016,
+    "rating": 8.7,
+    "genre": "Sci-Fi",
+    "row": "Popular TV Shows",
+    "poster": "/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+    "description": "A group of friends uncovers secret experiments and supernatural forces after a child disappears.",
+    "cast": [
+      "Millie Bobby Brown",
+      "Finn Wolfhard",
+      "Winona Ryder",
+      "David Harbour",
+      "Gaten Matarazzo"
+    ],
+    "overview": "In the town of Hawkins, a boy’s disappearance leads his friends and family toward secret government experiments and a dangerous alternate dimension. A mysterious girl with unusual abilities becomes central to uncovering the threat."
+  },
+  {
+    "id": "breaking-bad",
+    "title": "Breaking Bad",
+    "type": "series",
+    "year": 2008,
+    "rating": 9.5,
+    "genre": "Crime",
+    "row": "Popular TV Shows",
+    "poster": "/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg",
+    "description": "A chemistry teacher enters the drug trade after a serious diagnosis changes the direction of his life.",
+    "cast": [
+      "Bryan Cranston",
+      "Aaron Paul",
+      "Anna Gunn",
+      "Dean Norris",
+      "Betsy Brandt"
+    ],
+    "overview": "After receiving a serious medical diagnosis, chemistry teacher Walter White turns to producing illegal drugs with former student Jesse Pinkman. What begins as a plan to secure his family’s finances grows into a dangerous life of crime and deception."
+  },
+  {
+    "id": "wednesday",
+    "title": "Wednesday",
+    "type": "series",
+    "year": 2022,
+    "rating": 8.0,
+    "genre": "Mystery",
+    "row": "Popular TV Shows",
+    "poster": "/9PFonBhy4cQy7Jz20NpMygczOkv.jpg",
+    "description": "Wednesday Addams investigates a mystery while learning to navigate life at Nevermore Academy.",
+    "cast": [
+      "Jenna Ortega",
+      "Gwendoline Christie",
+      "Riki Lindhome",
+      "Christina Ricci",
+      "Hunter Doohan"
+    ],
+    "overview": "Wednesday Addams enrols at Nevermore Academy, a school for students with unusual abilities. While struggling to fit in, she investigates a series of mysterious attacks and uncovers secrets connected to the school and her own family."
+  },
+  {
+    "id": "money-heist",
+    "title": "Money Heist",
+    "type": "series",
+    "year": 2017,
+    "rating": 8.2,
+    "genre": "Crime",
+    "row": "Popular TV Shows",
+    "poster": "/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
+    "description": "A criminal mastermind brings together a group of specialists for an ambitious robbery in Spain.",
+    "cast": [
+      "Úrsula Corberó",
+      "Álvaro Morte",
+      "Itziar Ituño",
+      "Pedro Alonso",
+      "Miguel Herrán"
+    ],
+    "overview": "A mysterious man known as the Professor recruits a group of specialists for an elaborate heist. Inside the target building, the crew must manage hostages, pressure from the police, and the complicated relationships within their own team."
+  },
+  {
+    "id": "last-of-us",
+    "title": "The Last of Us",
+    "type": "series",
+    "year": 2023,
+    "rating": 8.7,
+    "genre": "Drama",
+    "row": "Popular TV Shows",
+    "poster": "/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+    "description": "A survivor escorts a teenage girl across a dangerous country after a devastating global outbreak.",
+    "cast": [
+      "Pedro Pascal",
+      "Bella Ramsey",
+      "Gabriel Luna",
+      "Anna Torv",
+      "Nico Parker"
+    ],
+    "overview": "In a world devastated by a fungal outbreak, hardened survivor Joel is tasked with escorting teenager Ellie across the United States. Their dangerous journey gradually develops into a bond shaped by loss, trust, and difficult choices."
+  },
+  {
+    "id": "witcher",
+    "title": "The Witcher",
+    "type": "series",
+    "year": 2019,
+    "rating": 8.0,
+    "genre": "Fantasy",
+    "row": "Popular TV Shows",
+    "poster": "/cZ0d3rtvXPVvuiX22sP79K3Hmjz.jpg",
+    "description": "A monster hunter travels through a troubled world where people can be more dangerous than creatures.",
+    "cast": [
+      "Henry Cavill",
+      "Anya Chalotra",
+      "Freya Allan",
+      "Joey Batey",
+      "MyAnna Buring"
+    ],
+    "overview": "Geralt of Rivia is a solitary monster hunter navigating a continent filled with political conflict and supernatural dangers. His path becomes intertwined with the sorceress Yennefer and the young princess Ciri, whose destiny has far-reaching consequences."
+  },
+  {
+    "id": "barbie",
+    "title": "Barbie",
+    "type": "movie",
+    "year": 2023,
+    "rating": 7.0,
+    "genre": "Comedy",
+    "row": "More to Watch",
+    "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+    "description": "Barbie leaves her perfect home and travels to the real world to discover what it means to be human.",
+    "cast": [
+      "Margot Robbie",
+      "Ryan Gosling",
+      "America Ferrera",
+      "Kate McKinnon",
+      "Will Ferrell"
+    ],
+    "overview": "Living in the seemingly perfect world of Barbieland, Barbie begins to experience unexpected thoughts and changes. A journey into the real world with Ken challenges their assumptions and leads Barbie to question identity, purpose, and what it means to be human."
+  },
+  {
+    "id": "joker",
+    "title": "Joker",
+    "type": "movie",
+    "year": 2019,
+    "rating": 8.4,
+    "genre": "Drama",
+    "row": "More to Watch",
+    "poster": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+    "description": "A struggling performer in Gotham slowly transforms into the figure who will become the Joker.",
+    "cast": [
+      "Joaquin Phoenix",
+      "Robert De Niro",
+      "Zazie Beetz",
+      "Frances Conroy",
+      "Brett Cullen"
+    ],
+    "overview": "Arthur Fleck is a struggling comedian living in a city marked by inequality and indifference. As he faces repeated rejection and personal hardship, his grip on reality weakens and he gradually becomes the criminal figure known as the Joker."
+  },
+  {
+    "id": "spiderman-nwh",
+    "title": "Spider-Man: No Way Home",
+    "type": "movie",
+    "year": 2021,
+    "rating": 8.2,
+    "genre": "Action",
+    "row": "More to Watch",
+    "poster": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+    "description": "Peter Parker asks for help after his identity is revealed, causing visitors from other worlds to appear.",
+    "cast": [
+      "Tom Holland",
+      "Zendaya",
+      "Benedict Cumberbatch",
+      "Jacob Batalon",
+      "Willem Dafoe"
+    ],
+    "overview": "After Peter Parker’s identity as Spider-Man becomes public, he asks Doctor Strange for help. A spell goes wrong and brings visitors from other realities into his world, forcing Peter to confront the consequences of trying to fix everything."
+  },
+  {
+    "id": "game-of-thrones",
+    "title": "Game of Thrones",
+    "type": "series",
+    "year": 2011,
+    "rating": 9.2,
+    "genre": "Fantasy",
+    "row": "More to Watch",
+    "poster": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+    "description": "Powerful families compete for control of the Iron Throne while a greater danger rises in the north.",
+    "cast": [
+      "Emilia Clarke",
+      "Kit Harington",
+      "Peter Dinklage",
+      "Lena Headey",
+      "Maisie Williams"
+    ],
+    "overview": "Noble families compete for power over the Seven Kingdoms while alliances shift and conflicts spread. Beyond the political struggles, an ancient threat grows in the north, challenging the divided kingdoms to face a danger larger than the Iron Throne."
+  },
+  {
+    "id": "peaky-blinders",
+    "title": "Peaky Blinders",
+    "type": "series",
+    "year": 2013,
+    "rating": 8.8,
+    "genre": "Crime",
+    "row": "More to Watch",
+    "poster": "/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+    "description": "A crime family led by Tommy Shelby builds its influence in Birmingham after the First World War.",
+    "cast": [
+      "Cillian Murphy",
+      "Paul Anderson",
+      "Helen McCrory",
+      "Sophie Rundle",
+      "Tom Hardy"
+    ],
+    "overview": "Set in post-First World War Birmingham, the series follows the Shelby family and their criminal organisation. Ambitious leader Tommy Shelby seeks to expand the family’s influence while navigating rival gangs, political pressure, and threats from within."
+  },
+  {
+    "id": "the-boys",
+    "title": "The Boys",
+    "type": "series",
+    "year": 2019,
+    "rating": 8.7,
+    "genre": "Action",
+    "row": "More to Watch",
+    "poster": "/2zmTngn1tYC1AvfnrFLhxeD82hz.jpg",
+    "description": "A group of vigilantes tries to expose superheroes who abuse their fame and power.",
+    "cast": [
+      "Karl Urban",
+      "Jack Quaid",
+      "Antony Starr",
+      "Erin Moriarty",
+      "Karen Fukuhara"
+    ],
+    "overview": "In a world where superheroes are celebrated celebrities, a group known as the Boys works to expose those who abuse their power. Their conflict with the powerful corporation behind the heroes reveals corruption, manipulation, and the cost of unchecked fame."
+  }
+]
